@@ -1,0 +1,4 @@
+selenium==4.15.2
+linkedin-scraper==2.11.5
+playwright==1.40.0
+python-dotenv==1.0.0
